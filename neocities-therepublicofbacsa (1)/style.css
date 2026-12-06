@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #111111;
+}
+
+/* Fixed top bar */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  z-index: 1000;
+}
+
+.topbar-logo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.topbar-logo img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.topbar-links {
+  display: flex;
+  gap: 32px;
+}
+
+.topbar-links a {
+  text-decoration: none;
+  color: #111111;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transition: opacity 0.15s ease;
+}
+
+.topbar-links a:hover {
+  opacity: 0.6;
+}
+
+/* Push page content below the fixed bar */
+.page-content {
+  max-width: 900px;
+  margin: 64px auto 0;
+  padding: 48px 32px;
+}
+
+/* Mobile: stack/simplify if screen is narrow */
+@media (max-width: 600px) {
+  .topbar {
+    padding: 0 16px;
+  }
+  .topbar-links {
+    gap: 16px;
+  }
+  .topbar-links a {
+    font-size: 12px;
+  }
+  .topbar-logo img {
+    height: 28px;
+  }
+}
+
+.chat-button {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1000;
+  padding: 12px 20px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  font: inherit;
+  font-size: 32px;
+  border-radius: 8px;
+}
+
+.chat-button:hover,
+.chat-button:focus-visible {
+  background: #333;
+}
+/* ---------- Page intro (subtitle under h1) ---------- */
+.page-intro {
+  color: #555555;
+  margin-top: 8px;
+  margin-bottom: 32px;
+}
+
+/* ---------- News (hirek.html) ---------- */
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.news-date {
+  font-size: 13px;
+  color: #777777;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.news-item h3 {
+  margin-bottom: 8px;
+}
+
+.news-item a {
+  color: #111111;
+}
+
+/* ---------- Officials (tisztviselok.html) ---------- */
+.official-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.official-card {
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  text-align: center;
+}
+
+.official-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.official-card h3 {
+  margin-bottom: 4px;
+}
+
+.official-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #777777;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.official-bio {
+  font-size: 15px;
+  line-height: 1.5;
+}
+/* Lists: indent and spacing */
+ul {
+  margin-top: 1em;      /* space between the heading above and the list */
+  padding-left: 2em;    /* indent */
+}
+
+li {
+  margin-bottom: 0.5em; /* space between bullets */
+}
